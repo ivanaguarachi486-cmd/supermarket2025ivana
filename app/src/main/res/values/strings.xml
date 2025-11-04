@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">SurMarket</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="user">Nombre de Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="passwordrecover">Recuperar Contraseña</string>
+    <string name="registerhere">Registrate Aquí</string>
+    <string name="register">Registrarse</string>
+    <string name="selectusername">Elige un nombre de Usuario</string>
+    <string name="insertusername">Escribe tu nombre de usuario</string>
+    <string name="insertpassword">Escribe tu contraseña</string>
+    <string name="validationError">Error de validación</string>
+    <string name="userError">Error de usuario</string>
+    <string name="PasswordError">Error de contraseña</string>
+    <string name="welcome">Bienvenido a SuperMarket</string>
+    <string name="wrongUserOrPassword">Usuario o Contraseña incorrecta</string>
+    <string name="passwordreset">Restablecer contraseña</string>
+    <string name="newpassword">Nueva contraseña</string>
+    <string name="confirmnewpassword">Confirma nueva contraseña</string>
+    <string name="newresetpassword">Ingresa una nueva contraseña para tu cuenta</string>
+    <string name="usernameorce">Nombre de usuario o correo electrónico</string>
+    <string name="send">Enviar</string>
+    <string name="confirmPhone">Confirma tu número de celular</string>
+    <string name="confirm">Confirmar</string>
+    <string name="codphone">+591 </string>
+    <string name="confirmPhoneRegister">Confirma el número de celular con el cual te registraste.</string>
+    <string name="email">Email</string>
+    <string name="wrongfields">Los campos no estan correctamente llenados</string>
+    <string name="user_empty">El usuario es obligatorio.</string>
+    <string name="user_too_short">El usuario debe tener al menos 5 caracteres.</string>
+    <string name="user_no_spaces">El usuario no puede tener espacios.</string>
+    <string name="user_invalid_chars">Solo letras, números y _</string>
+    <string name="email_empty">El email es obligatorio.</string>
+    <string name="email_invalid_format">Email inválido. Ej: ivana@gmail.com</string>
+    <string name="pw_empty">La contraseña es obligatoria.</string>
+    <string name="pw_too_short">Mínimo 8 caracteres.</string>
+    <string name="pw_no_uppercase">Falta una letra mayúscula.</string>
+    <string name="pw_no_digit">Falta un número.</string>
+    <string name="pw_no_special">Falta un carácter especial (ej: @, #, $).</string>
+    <string name="name_empty">El nombre es obligatorio.</string>
+    <string name="name_too_short">El nombre debe tener al menos 5 letras.</string>
+    <string name="name_needs_surname">Ingresa nombre y apellido.</string>
+    <string name="name_invalid_chars">Solo letras y espacios.</string>
+    <string name="phone_empty">El teléfono es obligatorio.</string>
+    <string name="phone_too_short">Solo 8 dígitos.</string>
+    <string name="phone_only_numbers">Solo números.</string>
+    <!-- Etiquetas -->
+    <string name="label_email">Email</string>
+    <string name="label_full_name">Nombre completo</string>
+    <string name="label_phone">Teléfono</string>
+    <string name="label_address">Dirección</string>
+    <string name="label_register_date">Fecha de registro</string>
+    <string name="label_last_access">Último acceso</string>
+    <string name="label_groups">Grupos</string>
+    <string name="label_permissions">Permisos</string>
+    <string name="btn_change_password">Cambiar contraseña</string>
+
+    <!-- Valores de ejemplo (placeholders) -->
+    <string name="placeholder_username">Usuario123</string>
+    <string name="placeholder_user_id">ID: 456789</string>
+    <string name="placeholder_email">usuario123@email.com</string>
+    <string name="placeholder_full_name">Juan Pérez</string>
+    <string name="placeholder_phone">645 123 678</string>
+    <string name="placeholder_address">Calle Principal 123, Ciudad, Estado</string>
+    <string name="placeholder_register_date">15 de marzo de 2023</string>
+    <string name="placeholder_last_access">20 de mayo de 2024, 10:50 AM</string>
+    <string name="placeholder_groups">Administradores, Usuarios</string>
+    <string name="placeholder_permissions">Leer, Escribir, Eliminar</string>
+</resources>
